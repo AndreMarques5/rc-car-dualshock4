@@ -10,7 +10,7 @@ Carro telecomandado construído de raiz, controlado por um comando de PS4
 - Paragem automática se o comando desligar
 
 ## Ligações
-![Esquema de ligações](docs/esquema-ligacoes.png)
+![Esquema de ligações](docs/esquema_ligações.png)
 
 ## Como funciona
 1. O ESP32 emparelha com o comando por Bluetooth (biblioteca Bluepad32)
